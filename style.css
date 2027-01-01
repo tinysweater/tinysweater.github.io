@@ -100,3 +100,28 @@ footer {
         padding: 28px 20px;
     }
 }
+/* THE CURIOUS CABINET — SITE HEADER */
+
+.site-header {
+    text-align: center;
+    padding: 20px 0 30px;
+}
+
+.eyebrow {
+    color: #985e69;
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.site-header h1 {
+    color: var(--forest);
+    margin: 10px 0;
+}
+
+.tagline {
+    color: var(--walnut);
+    font-style: italic;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
