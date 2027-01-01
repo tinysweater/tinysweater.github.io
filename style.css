@@ -1,0 +1,92 @@
+
+/* MELLY LIKES CLOUDS
+   The Velvet Field Journal */
+
+:root {
+    --forest: #283629;
+    --walnut: #514034;
+    --parchment: #e9dfcc;
+    --rose: #c58f91;
+    --plum: #292326;
+    --ink: #302b27;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 60px 24px;
+    background-color: var(--parchment);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.8;
+}
+
+main {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 55px;
+    background: #f3ecdf;
+    border: 1px solid #c8b99f;
+    box-shadow: 0 12px 40px rgba(41, 35, 38, 0.12);
+}
+
+h1 {
+    color: var(--forest);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.2;
+    font-weight: normal;
+}
+
+h2 {
+    margin-top: 45px;
+    color: var(--walnut);
+    font-size: 1.5rem;
+    font-weight: normal;
+}
+
+p {
+    font-size: 1.05rem;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    padding: 5px 0;
+}
+
+a {
+    color: var(--forest);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #c8b99f;
+    margin: 35px 0;
+}
+
+footer {
+    margin-top: 50px;
+    color: var(--walnut);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+::selection {
+    background: var(--rose);
+    color: white;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    main {
+        padding: 28px 20px;
+    }
+}
