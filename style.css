@@ -90,3 +90,40 @@ footer {
         padding: 28px 20px;
     }
 }
+/* THE VELVET FIELD JOURNAL — finishing touches */
+
+main {
+  border: 1px solid #d2c2aa;
+  border-radius: 4px;
+  box-shadow: 0 12px 35px rgba(48, 43, 39, 0.08);
+}
+
+h1, h2, h3 {
+  color: var(--forest);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+h1 {
+  letter-spacing: -0.8px;
+}
+
+h2 {
+  margin-top: 30px;
+  font-weight: normal;
+}
+
+a {
+  color: var(--rose);
+  text-decoration-color: var(--rose);
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  color: var(--plum);
+}
+
+::selection {
+  background: var(--rose);
+  color: white;
+}
+
