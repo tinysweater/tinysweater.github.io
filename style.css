@@ -18,7 +18,7 @@
 body {
     margin: 0;
     padding: 60px 24px;
-    background: #292326;
+    background-color: var(--parchment);
     color: var(--ink);
     font-family: Georgia, "Times New Roman", serif;
     line-height: 1.8;
