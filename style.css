@@ -5,7 +5,7 @@
 :root {
     --forest: #283629;
     --walnut: #514034;
-    --parchment: #e9dfcc;
+    --parchment: #d8c8ad;
     --rose: #c58f91;
     --plum: #292326;
     --ink: #302b27;
@@ -18,7 +18,7 @@
 body {
     margin: 0;
     padding: 60px 24px;
-    background-color: var(--parchment);
+    background: #292326;
     color: var(--ink);
     font-family: Georgia, "Times New Roman", serif;
     line-height: 1.8;
@@ -28,9 +28,10 @@ main {
     max-width: 850px;
     margin: 0 auto;
     padding: 55px;
-    background: #f3ecdf;
-    border: 1px solid #c8b99f;
-    box-shadow: 0 12px 40px rgba(41, 35, 38, 0.12);
+    background: #e9dfcc;
+    border: 1px solid #a88d72;
+    border-radius: 5px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
 }
 
 h1 {
@@ -38,13 +39,17 @@ h1 {
     font-size: clamp(2rem, 5vw, 3.5rem);
     line-height: 1.2;
     font-weight: normal;
+    letter-spacing: -0.8px;
+}
+
+h2, h3 {
+    color: var(--walnut);
+    font-weight: normal;
 }
 
 h2 {
-    margin-top: 45px;
-    color: var(--walnut);
+    margin-top: 35px;
     font-size: 1.5rem;
-    font-weight: normal;
 }
 
 p {
@@ -60,7 +65,12 @@ li {
 }
 
 a {
-    color: var(--forest);
+    color: #985e69;
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    color: var(--plum);
 }
 
 hr {
@@ -90,40 +100,3 @@ footer {
         padding: 28px 20px;
     }
 }
-/* THE VELVET FIELD JOURNAL — finishing touches */
-
-main {
-  border: 1px solid #d2c2aa;
-  border-radius: 4px;
-  box-shadow: 0 12px 35px rgba(48, 43, 39, 0.08);
-}
-
-h1, h2, h3 {
-  color: var(--forest);
-  font-family: Georgia, "Times New Roman", serif;
-}
-
-h1 {
-  letter-spacing: -0.8px;
-}
-
-h2 {
-  margin-top: 30px;
-  font-weight: normal;
-}
-
-a {
-  color: var(--rose);
-  text-decoration-color: var(--rose);
-  text-underline-offset: 4px;
-}
-
-a:hover {
-  color: var(--plum);
-}
-
-::selection {
-  background: var(--rose);
-  color: white;
-}
-   
